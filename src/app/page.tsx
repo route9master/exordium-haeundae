@@ -9,6 +9,7 @@ import MobileBar from "@/components/MobileBar";
 import Overview from "@/components/Overview";
 import Plans from "@/components/Plans";
 import Register from "@/components/Register";
+import RegisterPopup from "@/components/RegisterPopup";
 
 export default function Home() {
   return (
@@ -26,6 +27,7 @@ export default function Home() {
       </main>
       <Footer />
       <MobileBar />
+      <RegisterPopup />
     </>
   );
 }
